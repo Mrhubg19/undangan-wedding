@@ -1,0 +1,357 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f6fff954;
+}
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px;
+  opacity:7;
+}
+
+.page{
+  min-height:100vh;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px;
+
+  opacity:5;
+  transform:scale(.95) translateY(30px);
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  position:relative;
+  overflow:hidden;
+}
+
+.page .container{
+  position:relative;
+  z-index:2;
+  width:90%;
+  max-width:1100px;
+}
+
+.animate-page{
+  display:flex !important;
+  animation: pageTransition 1.5s ease forwards;
+}
+
+.page::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(255, 253, 253, 0);
+  z-index:1;
+}
+
+/* PAGE 1 - Mempelai */
+#page1{
+  background:
+  linear-gradient(rgba(231, 228, 228, 0.45),rgba(0,0,0,.45)),
+  url('assets/1.jpeg') center/cover;
+}
+
+/* PAGE 2 - Acara */
+#page2{
+  background:
+  linear-gradient(rgba(231, 228, 228, 0.45),rgba(0,0,0,.45)),
+  url('assets/2.jpeg') center/cover;
+}
+
+/* PAGE 3 - Lokasi */
+#page3{
+  background:
+  linear-gradient(rgba(231, 228, 228, 0.45),rgba(0,0,0,.45)),
+  url('assets/3.jpeg') center/cover;
+}
+
+/* PAGE 4 - Gallery */
+#page4{
+  background:
+  linear-gradient(rgba(231, 228, 228, 0.45),rgba(0,0,0,.45)),
+  url('assets/5.jpeg') center/cover;
+}
+
+/* PAGE 5 - Rekening */
+#page5{
+  background:
+  linear-gradient(rgba(0, 0, 0, 0),rgba(252, 250, 250, 0.829)),
+  url('assets/9.jpg') center/cover;
+}
+
+/* PAGE 6 - RSVP */
+#page6{
+  background:
+  linear-gradient(rgba(0, 0, 0, 0),rgba(255, 253, 253, 0)),
+  url('assets/11.jpg') center/cover;
+}
+
+@keyframes pageTransition{
+  0%{
+    opacity:0;
+    transform:translateY(60px) scale(.9);
+    filter:blur(8px);
+  }
+
+  100%{
+    opacity:1;
+    transform:translateY(0) scale(1);
+    filter:blur(0);
+  }
+}
+
+.hero{
+background:url('assets/5.jpeg') center/cover;
+color:rgb(255, 255, 255);
+}
+
+.hidden-page{
+display:none;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+}
+
+h1,h2,h3{
+font-family:'Amiri',serif;
+}
+
+.btn{
+padding:15px 25px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:#198754;
+color:white;
+margin-top:30px;
+}
+
+.couple{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin:30px 0;
+}
+
+.couple-box,.event-box{
+background:rgba(255, 255, 255, 0.13);
+padding:25px;
+border-radius:30px;
+box-shadow:0 8px 20px rgb(14, 13, 13);
+}
+
+.couple-box img{
+width:100%;
+height:400px;
+object-fit:cover;
+border-radius:20px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:30px;
+}
+
+input,select,textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border-radius:15px;
+border:1px solid #ddd;
+}
+
+#countdown{
+font-size:30px;
+margin-top:20px;
+color:#ffffff;
+}
+
+/* Konsisten di semua device */
+html{
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  overflow-x:hidden;
+}
+
+/* Semua gambar fleksibel */
+img{
+  max-width:150%;
+  height:auto;
+  display:block;
+}
+
+.ayat{
+  margin-top:40px;
+  padding:40px 35px;
+  border-radius:25px;
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,0.25);
+  box-shadow:0 8px 30px rgba(0,0,0,0.15);
+  text-align:center;
+}
+
+.ayat h3{
+  font-family:'Amiri', serif;
+  font-size:38px;
+  color:#f8e7b0;
+  margin-bottom:20px;
+  letter-spacing:2px;
+}
+
+.ayat p{
+  font-family:'Poppins', sans-serif;
+  font-size:18px;
+  line-height:1.9;
+  color:white;
+  font-weight:300;
+  max-width:850px;
+  margin:auto;
+  letter-spacing:.5px;
+}
+
+/* Mobile tetap sama, hanya mengecil proporsional */
+@media screen and (max-width:768px){
+
+  .container{
+    width:95%;
+    max-width:1100px;
+  }
+
+  .hero,
+  .page{
+    padding:20px;
+  }
+
+  .couple{
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+
+  .couple-box{
+    padding:12px;
+  }
+
+  .couple-box img{
+    height:180px;
+  }
+
+  .couple-box h3{
+    font-size:22px;
+  }
+
+  .couple-box p{
+    font-size:12px;
+  }
+
+  .btn{
+    min-width:180px;
+  }
+}
+
+/* Semua judul halaman jadi putih */
+.page h2{
+  color: white;
+  font-size: 48px;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 12px rgba(0,0,0,0.5);
+}
+
+/* Konfirmasi Kehadiran */
+#page6 h2{
+  color:#f8e7b0;
+  font-family:'Amiri', serif;
+  letter-spacing:2px;
+  text-shadow:0 4px 15px rgba(255, 255, 255, 0.226);
+}
+
+#page6 input,
+#page6 select,
+#page6 textarea{
+  background: rgba(255,255,255,0.92);
+  color: #222;
+}
+
+#page6::placeholder{
+  color: #fffdfd;
+}
+
+/* Tulisan kecil di page */
+.page p{
+  color: white;
+}
+
+/* Event box tetap elegan */
+.event-box p,
+.event-box h3{
+  color:#000000;
+}
+
+.pay-img{
+  width:50px;
+}
+
+/* Wedding Gift */
+#page5 h2{
+  color:white;
+}
+
+/* Lokasi */
+#page3 h2{
+  color:white;
+}
+
+/* Gallery */
+#page4 h2{
+  color:white;
+}
+
+/* Acara */
+#page2 h2{
+  color:white;
+}
+
+/* Mempelai */
+#page1 h2{
+  color:white;
+}
+
+#mapLink{
+  display:inline-block;
+  margin-top:55px;
+  padding:16px 35px;
+  position:relative;
+}
+
+#daftarKomentar .komentar-item{
+  backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,0.15);
+}

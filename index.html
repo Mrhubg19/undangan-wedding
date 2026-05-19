@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Wedding Invitation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bg-music" loop>
+<source src="assets/music.mp3" type="audio/mp3">
+</audio>
+
+<!-- COVER -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
+    <h1>Muhamad Rendi Setiawan <br>& <br>Yeni Alvionita</h1>
+    <p>Kepada Yth.</p>
+    <h3 id="guestName"></h3>
+
+    <button class="btn btn-green" onclick="openInvitation()">
+      Buka Undangan
+    </button>
+  </div>
+</section>
+
+<!-- PAGE 1 -->
+<section class="page hidden-page" id="page1">
+  <div class="container">
+    <h2>Mempelai</h2>
+
+    <div class="couple">
+      <div class="couple-box">
+        <img src="assets/10.jpg">
+        <h3 id="groomName"></h3>
+        <p id="groomParent"></p>
+      </div>
+
+      <div class="couple-box">
+        <img src="assets/8.jpg">
+        <h3 id="brideName"></h3>
+        <p id="brideParent"></p>
+      </div>
+    </div>
+
+    <div class="ayat">
+      <h3>QS Ar Rum : 21</h3>
+      <p>وَمِنْ اٰيٰتِهٖٓ اَنْ خَلَقَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْٓا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةًۗ اِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّقَوْمٍ يَّتَفَكَّرُوْنَ</p>
+      <p>Di antara tanda-tanda (kebesaran)-Nya ialah bahwa Dia menciptakan pasangan-pasangan untukmu dari (jenis) dirimu sendiri agar kamu merasa tenteram kepadanya. Dia menjadikan di antaramu rasa cinta dan kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page hidden-page" id="page2">
+  <div class="container">
+    <h2>Acara Pernikahan</h2>
+
+    <div class="event-box">
+      <h3>Akad Nikah</h3>
+      <p id="akadDate"></p>
+      <p id="akadTime"></p>
+      <p id="akadLocation"></p>
+    </div>
+
+    <div class="event-box">
+      <h3>Resepsi</h3>
+      <p id="resepsiDate"></p>
+      <p id="resepsiTime"></p>
+      <p id="resepsiLocation"></p>
+    </div>
+
+    <div id="countdown"></div>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page hidden-page" id="page3">
+  <div class="container">
+    <h2>Lokasi Acara</h2>
+
+    <div class="event-box">
+      <h3 id="mapTitle"></h3>
+      <p id="mapAddress"></p>
+
+      <a id="mapLink" target="_blank" class="btn btn-green">
+        Buka Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page hidden-page" id="page4">
+  <div class="container">
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+      <img src="assets/7.jpg">
+      <img src="assets/2.jpeg">
+      <img src="assets/3.jpeg">
+      <img src="assets/5.jpeg">
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page hidden-page" id="page5">
+  <div class="container">
+    <h2>Wedding Gift</h2>
+
+    <div class="event-box">
+      <img src="assets/bca.png" class="pay-img">
+      <h3>BCA</h3>
+      <p>8721061124</p>
+      <p>a.n Muhammad Rendi Setiawan</p>
+
+      <img src="assets/gopay.png" class="pay-img">
+      <h3>Gopay</h3>
+      <p>0857-7518-9702</p>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page hidden-page" id="page6">
+  <div class="container">
+    <h2>Konfirmasi Kehadiran</h2>
+
+    <input type="text" id="namaKomentar" placeholder="Nama">
+
+    <select id="statusHadir">
+      <option>Hadir</option>
+      <option>Tidak Hadir</option>
+    </select>
+
+    <textarea id="pesanKomentar" rows="5"></textarea>
+
+    <button class="btn btn-green" onclick="kirimKomentar()">
+      Kirim
+    </button>
+
+    <div id="daftarKomentar"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
